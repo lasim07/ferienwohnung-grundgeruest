@@ -291,3 +291,142 @@ footer h4 {
 
     margin-bottom: 10px;
 }
+.galerie-seite {
+    padding: 50px;
+}
+
+.galerie-seite h1 {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+.slider {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.filmstreifen {
+    display: flex;
+
+    gap: 20px;
+}
+
+.filmstreifen img {
+    width: 350px;
+
+    height: 250px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.pfeil {
+    font-size: 2rem;
+
+    padding: 15px 25px;
+}
+.buchung {
+    padding: 60px;
+}
+
+.buchung h1 {
+    text-align: center;
+    font-family: 'Cinzel', serif;
+    color: #4c4035;
+    margin-bottom: 40px;
+}
+
+.buchung h2 {
+    font-family: 'Cinzel', serif;
+    color: #7b1e3a;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+form {
+    max-width: 900px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    border: 2px solid #d9cec3;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+
+    font-size: 1rem;
+}
+
+.zweispaltig {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+}
+
+.radio-gruppe label,
+.checkbox-gruppe label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.radio-gruppe input,
+.checkbox-gruppe input {
+    width: auto;
+    margin-right: 10px;
+}
+
+.datenschutz {
+    margin-top: 20px;
+}
+
+button {
+    margin-top: 30px;
+}
+nav {
+    text-align: center;
+
+    background: #f3ede7;
+
+    padding: 20px;
+}
+
+nav a {
+    text-decoration: none;
+
+    color: #4c4035;
+
+    font-weight: bold;
+
+    margin: 0 20px;
+
+    font-size: 1.1rem;
+
+    font-family: 'Cinzel', serif;
+}
+
+nav a:hover {
+    color: #7b1e3a;
+}
